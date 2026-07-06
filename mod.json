@@ -1,0 +1,20 @@
+{
+	"geode": "3.0.0-beta.1",
+	"gd": {
+		"win": "2.204",
+		"android": "2.204"
+	},
+	"id": "com.kamu.modkeren",
+	"name": "Mod Keren",
+	"developer": "Kamu",
+	"version": "1.0.0",
+	"description": "Mod dengan Draggable Button, Tab Menu, dan Bot Replay Placeholder",
+	"settings": {
+		"fps-value": {
+			"type": "float",
+			"default": 60.0,
+			"name": "FPS Bypass",
+			"description": "Set FPS yang diinginkan"
+		}
+	}
+}
